@@ -1,0 +1,455 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tamil Calendar Sheet//tamilcalendarsheet.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tamil Festivals 2027
+X-WR-CALDESC:Tamil festivals for 2027 (and December 2026) with dates for Ch
+ ennai\, from tamilcalendarsheet.com.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:P1W
+X-PUBLISHED-TTL:P1W
+BEGIN:VEVENT
+UID:subrahmanya-sashti-2026-12-15@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Subramanya Sashti · சுப்பிரமணிய சஷ்
+ டி
+DESCRIPTION:Karthigai 29 (கார்த்திகை 29). Sashti of the
+  Margashirsha lunar month. Rahu Kalam 14:54–16:20. Timings for Chennai: 
+ https://tamilcalendarsheet.com/2026/december/15
+URL:https://tamilcalendarsheet.com/2026/december/15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vaikunta-ekadasi-2026-12-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Vaikunta Ekadasi · வைகுண்ட ஏகாதசி
+DESCRIPTION:Margazhi 5 (மார்கழி 5). Shukla Ekadasi in the mon
+ th of Margazhi (Smarta rule for the day). Rahu Kalam 16:22–17:47. Timing
+ s for Chennai: https://tamilcalendarsheet.com/2026/december/20
+URL:https://tamilcalendarsheet.com/2026/december/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arudra-darshan-2026-12-24@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Arudra Darshan · ஆருத்ரா தரிசனம்
+DESCRIPTION:Margazhi 9 (மார்கழி 9). Thiruvathirai nakshatram 
+ at sunrise\, in the month of Margazhi. Rahu Kalam 13:34–14:59. Timings f
+ or Chennai: https://tamilcalendarsheet.com/2026/december/24
+URL:https://tamilcalendarsheet.com/2026/december/24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hanumath-jayanthi-2027-01-07@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Hanumath Jayanthi · அனுமத் ஜெயந்தி
+DESCRIPTION:Margazhi 23 (மார்கழி 23). Amavasai in the month o
+ f Margazhi. Rahu Kalam 13:40–15:06. Timings for Chennai: https://tamilca
+ lendarsheet.com/2027/january/7
+URL:https://tamilcalendarsheet.com/2027/january/7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bhogi-2027-01-14@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Bhogi · போகி
+DESCRIPTION:Margazhi 30 (மார்கழி 30). Last day of Margazhi\, 
+ the day before Thai 1. Rahu Kalam 13:44–15:09. Timings for Chennai: http
+ s://tamilcalendarsheet.com/2027/january/14
+URL:https://tamilcalendarsheet.com/2027/january/14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:thai-pongal-2027-01-15@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Thai Pongal · தைப் பொங்கல்
+DESCRIPTION:Thai 1 (தை 1). Thai 1\, the day the Sun enters Makara (side
+ real Capricorn). Rahu Kalam 10:52–12:18. Timings for Chennai: https://ta
+ milcalendarsheet.com/2027/january/15
+URL:https://tamilcalendarsheet.com/2027/january/15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mattu-pongal-2027-01-16@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Mattu Pongal · மாட்டுப் பொங்கல்
+DESCRIPTION:Thai 2 (தை 2). Thai 2\, the day after Thai Pongal. Rahu Kal
+ am 09:27–10:53. Timings for Chennai: https://tamilcalendarsheet.com/2027
+ /january/16
+URL:https://tamilcalendarsheet.com/2027/january/16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:thai-pusam-2027-01-22@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Thaipusam · தைப்பூசம்
+DESCRIPTION:Thai 8 (தை 8). Poosam nakshatram in Thai\, on the Pournami 
+ it coincides with. Rahu Kalam 10:54–12:20. Timings for Chennai: https://
+ tamilcalendarsheet.com/2027/january/22
+URL:https://tamilcalendarsheet.com/2027/january/22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:thai-amavasai-2027-02-06@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Thai Amavasai · தை அமாவாசை
+DESCRIPTION:Thai 23 (தை 23). Amavasai in the month of Thai. Rahu Kalam 
+ 09:29–10:56. Timings for Chennai: https://tamilcalendarsheet.com/2027/fe
+ bruary/6
+URL:https://tamilcalendarsheet.com/2027/february/6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ratha-saptami-2027-02-13@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Ratha Saptami · ரத சப்தமி
+DESCRIPTION:Maasi 1 (மாசி 1). Magha month\, Shukla Saptami at sunri
+ se. Rahu Kalam 09:28–10:55. Timings for Chennai: https://tamilcalendarsh
+ eet.com/2027/february/13
+URL:https://tamilcalendarsheet.com/2027/february/13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:masi-magam-2027-02-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Masi Magam · மாசி மகம்
+DESCRIPTION:Maasi 8 (மாசி 8). Magam nakshatram in Maasi\, on the Po
+ urnami it coincides with. Rahu Kalam 09:26–10:54. Timings for Chennai: h
+ ttps://tamilcalendarsheet.com/2027/february/20
+URL:https://tamilcalendarsheet.com/2027/february/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:maha-shivaratri-2027-03-06@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Maha Shivaratri · மகா சிவராத்திரி
+DESCRIPTION:Maasi 22 (மாசி 22). Magha month\, Krishna Chaturdasi at
+  midnight (nishita). Rahu Kalam 09:21–10:51. Timings for Chennai: https:
+ //tamilcalendarsheet.com/2027/march/6
+URL:https://tamilcalendarsheet.com/2027/march/6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karadaiyan-nombu-2027-03-15@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Karadaiyan Nombu · காரடையான் நோன்பு
+DESCRIPTION:Panguni 1 (பங்குனி 1). The day the Sun moves from
+  Maasi into Panguni. Rahu Kalam 07:47–09:17. Timings for Chennai: https:
+ //tamilcalendarsheet.com/2027/march/15
+URL:https://tamilcalendarsheet.com/2027/march/15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:panguni-uthiram-2027-03-22@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Panguni Uthiram · பங்குனி உத்திரம்
+DESCRIPTION:Panguni 8 (பங்குனி 8). Uthiram nakshatram in Pang
+ uni\, on the Pournami it coincides with. Rahu Kalam 07:43–09:14. Timings
+  for Chennai: https://tamilcalendarsheet.com/2027/march/22
+URL:https://tamilcalendarsheet.com/2027/march/22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:puthandu-2027-04-14@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Tamil New Year (Puthandu) · தமிழ்ப் புத்
+ தாண்டு
+DESCRIPTION:Chithirai 1 (சித்திரை 1). Chithirai 1\, the day
+  the Sun enters Mesha. Rahu Kalam 12:09–13:42. Timings for Chennai: http
+ s://tamilcalendarsheet.com/2027/april/14
+URL:https://tamilcalendarsheet.com/2027/april/14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rama-navami-2027-04-15@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Rama Navami · ராம நவமி
+DESCRIPTION:Chithirai 2 (சித்திரை 2). Chaitra month\, Shukl
+ a Navami at midday (madhyahna). Rahu Kalam 13:42–15:15. Timings for Chen
+ nai: https://tamilcalendarsheet.com/2027/april/15
+URL:https://tamilcalendarsheet.com/2027/april/15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chitra-pournami-2027-04-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Chitra Pournami · சித்ரா பௌர்ணமி
+DESCRIPTION:Chithirai 7 (சித்திரை 7). Pournami in the month
+  of Chithirai. Rahu Kalam 15:15–16:49. Timings for Chennai: https://tami
+ lcalendarsheet.com/2027/april/20
+URL:https://tamilcalendarsheet.com/2027/april/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agni-nakshatram-begins-2027-05-04@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Agni Nakshatram begins · அக்னி நட்சத்தி
+ ரம் ஆரம்பம்
+DESCRIPTION:Chithirai 21 (சித்திரை 21). Sun enters the 3rd 
+ pada of Bharani. Rahu Kalam 15:15–16:50. Timings for Chennai: https://ta
+ milcalendarsheet.com/2027/may/4
+URL:https://tamilcalendarsheet.com/2027/may/4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:akshaya-tritiya-2027-05-09@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Akshaya Tritiya · அட்சய திருதியை
+DESCRIPTION:Chithirai 26 (சித்திரை 26). Vaishakha month\, S
+ hukla Tritiya at sunrise. Rahu Kalam 16:51–18:26. Timings for Chennai: h
+ ttps://tamilcalendarsheet.com/2027/may/9
+URL:https://tamilcalendarsheet.com/2027/may/9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vaikasi-visakam-2027-05-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Vaikasi Visakam · வைகாசி விசாகம்
+DESCRIPTION:Vaikasi 6 (வைகாசி 6). Visakam nakshatram in Vaikasi
+ \, on the Pournami it coincides with. Rahu Kalam 13:41–15:17. Timings fo
+ r Chennai: https://tamilcalendarsheet.com/2027/may/20
+URL:https://tamilcalendarsheet.com/2027/may/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agni-nakshatram-ends-2027-05-29@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Agni Nakshatram ends · அக்னி நட்சத்திர
+ ம் முடிவு
+DESCRIPTION:Vaikasi 15 (வைகாசி 15). Sun leaves the 1st pada of 
+ Rohini. Rahu Kalam 08:54–10:30. Timings for Chennai: https://tamilcalend
+ arsheet.com/2027/may/29
+URL:https://tamilcalendarsheet.com/2027/may/29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aadi-amavasai-2027-08-02@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Aadi Amavasai · ஆடி அமாவாசை
+DESCRIPTION:Aadi 17 (ஆடி 17). Amavasai in the month of Aadi. Rahu Kal
+ am 07:30–09:05. Timings for Chennai: https://tamilcalendarsheet.com/2027
+ /august/2
+URL:https://tamilcalendarsheet.com/2027/august/2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aadi-perukku-2027-08-03@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Aadi Perukku · ஆடிப் பெருக்கு
+DESCRIPTION:Aadi 18 (ஆடி 18). Aadi 18. Rahu Kalam 15:25–17:00. Timi
+ ngs for Chennai: https://tamilcalendarsheet.com/2027/august/3
+URL:https://tamilcalendarsheet.com/2027/august/3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aadi-pooram-2027-08-05@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Aadi Pooram (Andal Jayanthi) · ஆடிப் பூரம்
+DESCRIPTION:Aadi 20 (ஆடி 20). Pooram nakshatram at sunrise in the mon
+ th of Aadi. Rahu Kalam 13:50–15:25. Timings for Chennai: https://tamilca
+ lendarsheet.com/2027/august/5
+URL:https://tamilcalendarsheet.com/2027/august/5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:varalakshmi-vratam-2027-08-13@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Varalakshmi Vratam · வரலட்சுமி விரத
+ ம்
+DESCRIPTION:Aadi 28 (ஆடி 28). The Friday before Shravana Pournami. Ra
+ hu Kalam 10:39–12:14. Timings for Chennai: https://tamilcalendarsheet.co
+ m/2027/august/13
+URL:https://tamilcalendarsheet.com/2027/august/13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:krishna-jayanthi-2027-08-25@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Krishna Jayanthi (Gokulashtami) · கிருஷ்ண ஜெய
+ ந்தி
+DESCRIPTION:Aavani 9 (ஆவணி 9). Shravana month\, Krishna Ashtami at 
+ sunrise. Rahu Kalam 12:11–13:44. Timings for Chennai: https://tamilcalen
+ darsheet.com/2027/august/25
+URL:https://tamilcalendarsheet.com/2027/august/25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinayagar-chathurthi-2027-09-04@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Vinayagar Chathurthi · விநாயகர் சதுர்
+ த்தி
+DESCRIPTION:Aavani 19 (ஆவணி 19). Bhadrapada month\, Shukla Chaturth
+ i at midday (madhyahna). Rahu Kalam 09:03–10:35. Timings for Chennai: ht
+ tps://tamilcalendarsheet.com/2027/september/4
+URL:https://tamilcalendarsheet.com/2027/september/4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mahalaya-amavasai-2027-09-29@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Mahalaya Amavasai · மகாளய அமாவாசை
+DESCRIPTION:Purattasi 13 (புரட்டாசி 13). Amavasai that en
+ ds the Bhadrapada lunar month. Rahu Kalam 11:59–13:30. Timings for Chenn
+ ai: https://tamilcalendarsheet.com/2027/september/29
+URL:https://tamilcalendarsheet.com/2027/september/29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:navarathiri-2027-09-30@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Navarathiri begins · நவராத்திரி ஆரம்
+ பம்
+DESCRIPTION:Purattasi 14 (புரட்டாசி 14). Ashwina month\, 
+ Shukla Prathamai at sunrise. Rahu Kalam 13:29–14:59. Timings for Chennai
+ : https://tamilcalendarsheet.com/2027/september/30
+URL:https://tamilcalendarsheet.com/2027/september/30
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:saraswathi-pooja-2027-10-09@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Saraswathi Pooja and Ayutha Pooja · சரஸ்வதி பூ
+ ஜை\, ஆயுத பூஜை
+DESCRIPTION:Purattasi 23 (புரட்டாசி 23). Ashwina month\, 
+ Shukla Navami at sunrise. Rahu Kalam 08:57–10:27. Timings for Chennai: h
+ ttps://tamilcalendarsheet.com/2027/october/9
+URL:https://tamilcalendarsheet.com/2027/october/9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vijayadasami-2027-10-09@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Vijayadasami · விஜயதசமி
+DESCRIPTION:Purattasi 23 (புரட்டாசி 23). Ashwina month\, 
+ Shukla Dasami in the afternoon (aparahna). Rahu Kalam 08:57–10:27. Timin
+ gs for Chennai: https://tamilcalendarsheet.com/2027/october/9
+URL:https://tamilcalendarsheet.com/2027/october/9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepavali-2027-10-28@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Deepavali · தீபாவளி
+DESCRIPTION:Aippasi 11 (ஐப்பசி 11). Naraka Chaturdasi: Ashwina 
+ month\, Krishna Chaturdasi at sunrise. Rahu Kalam 13:20–14:48. Timings f
+ or Chennai: https://tamilcalendarsheet.com/2027/october/28
+URL:https://tamilcalendarsheet.com/2027/october/28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:soora-samharam-2027-11-04@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Kandha Sashti (Soora Samharam) · கந்த சஷ்டி 
+ சூரசம்ஹாரம்
+DESCRIPTION:Aippasi 18 (ஐப்பசி 18). Sashti of the Kartika lunar
+  month. Rahu Kalam 13:20–14:47. Timings for Chennai: https://tamilcalend
+ arsheet.com/2027/november/4
+URL:https://tamilcalendarsheet.com/2027/november/4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:subrahmanya-sashti-2027-12-03@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Subramanya Sashti · சுப்பிரமணிய சஷ்
+ டி
+DESCRIPTION:Karthigai 17 (கார்த்திகை 17). Sashti of the
+  Margashirsha lunar month. Rahu Kalam 10:33–11:58. Timings for Chennai: 
+ https://tamilcalendarsheet.com/2027/december/3
+URL:https://tamilcalendarsheet.com/2027/december/3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-deepam-2027-12-11@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Karthigai Deepam · கார்த்திகை தீபம்
+DESCRIPTION:Karthigai 25 (கார்த்திகை 25). Karthigai nak
+ shatram through the evening\, in the month of Karthigai. Rahu Kalam 09:11
+ –10:37. Timings for Chennai: https://tamilcalendarsheet.com/2027/decembe
+ r/11
+URL:https://tamilcalendarsheet.com/2027/december/11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hanumath-jayanthi-2027-12-27@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Hanumath Jayanthi · அனுமத் ஜெயந்தி
+DESCRIPTION:Margazhi 12 (மார்கழி 12). Amavasai in the month o
+ f Margazhi. Rahu Kalam 07:54–09:19. Timings for Chennai: https://tamilca
+ lendarsheet.com/2027/december/27
+URL:https://tamilcalendarsheet.com/2027/december/27
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1507 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tamil Calendar Sheet//tamilcalendarsheet.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tamil Monthly Days 2027
+X-WR-CALDESC:Amavasai\, Pournami\, Pradosham\, Ekadasi\, Sashti\, Karthigai
+  and Sankatahara Chathurthi for 2027 (and December 2026)\, Chennai\, from 
+ tamilcalendarsheet.com.
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:P1W
+X-PUBLISHED-TTL:P1W
+BEGIN:VEVENT
+UID:ekadasi-2026-12-04@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Karthigai 18 (கார்த்திகை 18). Ekadasi curre
+ nt at sunrise (Smarta rule)\, in both halves of the month. Rahu Kalam 10:3
+ 3–11:59. Timings for Chennai: https://tamilcalendarsheet.com/2026/decemb
+ er/4
+URL:https://tamilcalendarsheet.com/2026/december/4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2026-12-06@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Karthigai 20 (கார்த்திகை 20). Trayodasi cur
+ rent at sunset\, in both halves of the month. Rahu Kalam 16:16–17:42. Ti
+ mings for Chennai: https://tamilcalendarsheet.com/2026/december/6
+URL:https://tamilcalendarsheet.com/2026/december/6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2026-12-08@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Karthigai 22 (கார்த்திகை 22). New moon: the
+  day the Amavasai tithi covers most of the afternoon. Rahu Kalam 14:51–1
+ 6:17. Timings for Chennai: https://tamilcalendarsheet.com/2026/december/8
+URL:https://tamilcalendarsheet.com/2026/december/8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2026-12-15@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Karthigai 29 (கார்த்திகை 29). Shukla Sashti
+ : the day Sashti begins in daytime\, else the day it is current at sunrise
+ . Rahu Kalam 14:54–16:20. Timings for Chennai: https://tamilcalendarshee
+ t.com/2026/december/15
+URL:https://tamilcalendarsheet.com/2026/december/15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2026-12-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Margazhi 5 (மார்கழி 5). Ekadasi current at sunris
+ e (Smarta rule)\, in both halves of the month. Rahu Kalam 16:22–17:47. T
+ imings for Chennai: https://tamilcalendarsheet.com/2026/december/20
+URL:https://tamilcalendarsheet.com/2026/december/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2026-12-21@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Margazhi 6 (மார்கழி 6). Trayodasi current at suns
+ et\, in both halves of the month. Rahu Kalam 07:51–09:16. Timings for Ch
+ ennai: https://tamilcalendarsheet.com/2026/december/21
+URL:https://tamilcalendarsheet.com/2026/december/21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2026-12-21@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Margazhi 6 (மார்கழி 6). The day Karthigai nakshat
+ ram is current at sunset. Rahu Kalam 07:51–09:16. Timings for Chennai: h
+ ttps://tamilcalendarsheet.com/2026/december/21
+URL:https://tamilcalendarsheet.com/2026/december/21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2026-12-23@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Margazhi 8 (மார்கழி 8). Full moon: the day the Po
+ urnami tithi covers most of the afternoon. Rahu Kalam 12:08–13:33. Timin
+ gs for Chennai: https://tamilcalendarsheet.com/2026/december/23
+URL:https://tamilcalendarsheet.com/2026/december/23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2026-12-26@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Margazhi 11 (மார்கழி 11). Krishna Chaturthi curre
+ nt at moonrise. Rahu Kalam 09:19–10:44. Timings for Chennai: https://tam
+ ilcalendarsheet.com/2026/december/26
+URL:https://tamilcalendarsheet.com/2026/december/26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-01-03@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Margazhi 19 (மார்கழி 19). Ekadasi current at sunr
+ ise (Smarta rule)\, in both halves of the month. Rahu Kalam 16:29–17:55.
+  Timings for Chennai: https://tamilcalendarsheet.com/2027/january/3
+URL:https://tamilcalendarsheet.com/2027/january/3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-01-05@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Margazhi 21 (மார்கழி 21). Trayodasi current at su
+ nset\, in both halves of the month. Rahu Kalam 15:05–16:30. Timings for 
+ Chennai: https://tamilcalendarsheet.com/2027/january/5
+URL:https://tamilcalendarsheet.com/2027/january/5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-01-07@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Margazhi 23 (மார்கழி 23). New moon: the day the A
+ mavasai tithi covers most of the afternoon. Rahu Kalam 13:40–15:06. Timi
+ ngs for Chennai: https://tamilcalendarsheet.com/2027/january/7
+URL:https://tamilcalendarsheet.com/2027/january/7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-01-13@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Margazhi 29 (மார்கழி 29). Shukla Sashti: the day 
+ Sashti begins in daytime\, else the day it is current at sunrise. Rahu Kal
+ am 12:17–13:43. Timings for Chennai: https://tamilcalendarsheet.com/2027
+ /january/13
+URL:https://tamilcalendarsheet.com/2027/january/13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-01-18@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Thai 4 (தை 4). Ekadasi current at sunrise (Smarta rule)\, i
+ n both halves of the month. Rahu Kalam 08:01–09:27. Timings for Chennai:
+  https://tamilcalendarsheet.com/2027/january/18
+URL:https://tamilcalendarsheet.com/2027/january/18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-01-18@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Thai 4 (தை 4). The day Karthigai nakshatram is current at s
+ unset. Rahu Kalam 08:01–09:27. Timings for Chennai: https://tamilcalenda
+ rsheet.com/2027/january/18
+URL:https://tamilcalendarsheet.com/2027/january/18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-01-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Thai 6 (தை 6). Trayodasi current at sunset\, in both halves
+  of the month. Rahu Kalam 12:20–13:46. Timings for Chennai: https://tami
+ lcalendarsheet.com/2027/january/20
+URL:https://tamilcalendarsheet.com/2027/january/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-01-22@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Thai 8 (தை 8). Full moon: the day the Pournami tithi covers
+  most of the afternoon. Rahu Kalam 10:54–12:20. Timings for Chennai: htt
+ ps://tamilcalendarsheet.com/2027/january/22
+URL:https://tamilcalendarsheet.com/2027/january/22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-01-25@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Thai 11 (தை 11). Krishna Chaturthi current at moonrise. Rah
+ u Kalam 08:02–09:29. Timings for Chennai: https://tamilcalendarsheet.com
+ /2027/january/25
+URL:https://tamilcalendarsheet.com/2027/january/25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-02-02@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Thai 19 (தை 19). Ekadasi current at sunrise (Smarta rule)\,
+  in both halves of the month. Rahu Kalam 15:16–16:43. Timings for Chenna
+ i: https://tamilcalendarsheet.com/2027/february/2
+URL:https://tamilcalendarsheet.com/2027/february/2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-02-03@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Thai 20 (தை 20). Trayodasi current at sunset\, in both halv
+ es of the month. Rahu Kalam 12:23–13:50. Timings for Chennai: https://ta
+ milcalendarsheet.com/2027/february/3
+URL:https://tamilcalendarsheet.com/2027/february/3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-02-06@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Thai 23 (தை 23). New moon: the day the Amavasai tithi cover
+ s most of the afternoon. Rahu Kalam 09:29–10:56. Timings for Chennai: ht
+ tps://tamilcalendarsheet.com/2027/february/6
+URL:https://tamilcalendarsheet.com/2027/february/6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-02-12@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Thai 29 (தை 29). Shukla Sashti: the day Sashti begins in da
+ ytime\, else the day it is current at sunrise. Rahu Kalam 10:56–12:23. T
+ imings for Chennai: https://tamilcalendarsheet.com/2027/february/12
+URL:https://tamilcalendarsheet.com/2027/february/12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-02-14@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Maasi 2 (மாசி 2). The day Karthigai nakshatram is curre
+ nt at sunset. Rahu Kalam 16:47–18:14. Timings for Chennai: https://tamil
+ calendarsheet.com/2027/february/14
+URL:https://tamilcalendarsheet.com/2027/february/14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-02-17@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Maasi 5 (மாசி 5). Ekadasi current at sunrise (Smarta ru
+ le)\, in both halves of the month. Rahu Kalam 12:23–13:51. Timings for C
+ hennai: https://tamilcalendarsheet.com/2027/february/17
+URL:https://tamilcalendarsheet.com/2027/february/17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-02-18@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Maasi 6 (மாசி 6). Trayodasi current at sunset\, in both
+  halves of the month. Rahu Kalam 13:51–15:19. Timings for Chennai: https
+ ://tamilcalendarsheet.com/2027/february/18
+URL:https://tamilcalendarsheet.com/2027/february/18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-02-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Maasi 8 (மாசி 8). Full moon: the day the Pournami tithi
+  covers most of the afternoon. Rahu Kalam 09:26–10:54. Timings for Chenn
+ ai: https://tamilcalendarsheet.com/2027/february/20
+URL:https://tamilcalendarsheet.com/2027/february/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-02-24@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Maasi 12 (மாசி 12). Krishna Chaturthi current at moonri
+ se. Rahu Kalam 12:22–13:51. Timings for Chennai: https://tamilcalendarsh
+ eet.com/2027/february/24
+URL:https://tamilcalendarsheet.com/2027/february/24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-03-04@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Maasi 20 (மாசி 20). Ekadasi current at sunrise (Smarta 
+ rule)\, in both halves of the month. Rahu Kalam 13:50–15:19. Timings for
+  Chennai: https://tamilcalendarsheet.com/2027/march/4
+URL:https://tamilcalendarsheet.com/2027/march/4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-03-05@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Maasi 21 (மாசி 21). Trayodasi current at sunset\, in bo
+ th halves of the month. Rahu Kalam 10:51–12:21. Timings for Chennai: htt
+ ps://tamilcalendarsheet.com/2027/march/5
+URL:https://tamilcalendarsheet.com/2027/march/5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-03-07@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Maasi 23 (மாசி 23). New moon: the day the Amavasai tith
+ i covers most of the afternoon. Rahu Kalam 16:49–18:19. Timings for Chen
+ nai: https://tamilcalendarsheet.com/2027/march/7
+URL:https://tamilcalendarsheet.com/2027/march/7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-03-13@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Maasi 29 (மாசி 29). Shukla Sashti: the day Sashti begin
+ s in daytime\, else the day it is current at sunrise. Rahu Kalam 09:18–1
+ 0:48. Timings for Chennai: https://tamilcalendarsheet.com/2027/march/13
+URL:https://tamilcalendarsheet.com/2027/march/13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-03-13@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Maasi 29 (மாசி 29). The day Karthigai nakshatram is cur
+ rent at sunset. Rahu Kalam 09:18–10:48. Timings for Chennai: https://tam
+ ilcalendarsheet.com/2027/march/13
+URL:https://tamilcalendarsheet.com/2027/march/13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-03-18@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Panguni 4 (பங்குனி 4). Ekadasi current at sunrise
+  (Smarta rule)\, in both halves of the month. Rahu Kalam 13:48–15:18. Ti
+ mings for Chennai: https://tamilcalendarsheet.com/2027/march/18
+URL:https://tamilcalendarsheet.com/2027/march/18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-03-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Panguni 6 (பங்குனி 6). Trayodasi current at sunse
+ t\, in both halves of the month. Rahu Kalam 09:15–10:46. Timings for Che
+ nnai: https://tamilcalendarsheet.com/2027/march/20
+URL:https://tamilcalendarsheet.com/2027/march/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-03-22@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Panguni 8 (பங்குனி 8). Full moon: the day the Pou
+ rnami tithi covers most of the afternoon. Rahu Kalam 07:43–09:14. Timing
+ s for Chennai: https://tamilcalendarsheet.com/2027/march/22
+URL:https://tamilcalendarsheet.com/2027/march/22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-03-25@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Panguni 11 (பங்குனி 11). Krishna Chaturthi curren
+ t at moonrise. Rahu Kalam 13:46–15:18. Timings for Chennai: https://tami
+ lcalendarsheet.com/2027/march/25
+URL:https://tamilcalendarsheet.com/2027/march/25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-04-02@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Panguni 19 (பங்குனி 19). Ekadasi current at sunri
+ se (Smarta rule)\, in both halves of the month. Rahu Kalam 10:41–12:13. 
+ Timings for Chennai: https://tamilcalendarsheet.com/2027/april/2
+URL:https://tamilcalendarsheet.com/2027/april/2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-04-04@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Panguni 21 (பங்குனி 21). Trayodasi current at sun
+ set\, in both halves of the month. Rahu Kalam 16:49–18:21. Timings for C
+ hennai: https://tamilcalendarsheet.com/2027/april/4
+URL:https://tamilcalendarsheet.com/2027/april/4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-04-06@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Panguni 23 (பங்குனி 23). New moon: the day the Am
+ avasai tithi covers most of the afternoon. Rahu Kalam 15:16–16:49. Timin
+ gs for Chennai: https://tamilcalendarsheet.com/2027/april/6
+URL:https://tamilcalendarsheet.com/2027/april/6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-04-09@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Panguni 26 (பங்குனி 26). The day Karthigai naksha
+ tram is current at sunset. Rahu Kalam 10:38–12:11. Timings for Chennai: 
+ https://tamilcalendarsheet.com/2027/april/9
+URL:https://tamilcalendarsheet.com/2027/april/9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-04-12@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Panguni 29 (பங்குனி 29). Shukla Sashti: the day S
+ ashti begins in daytime\, else the day it is current at sunrise. Rahu Kala
+ m 07:31–09:04. Timings for Chennai: https://tamilcalendarsheet.com/2027/
+ april/12
+URL:https://tamilcalendarsheet.com/2027/april/12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-04-17@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Chithirai 4 (சித்திரை 4). Ekadasi current at su
+ nrise (Smarta rule)\, in both halves of the month. Rahu Kalam 09:02–10:3
+ 5. Timings for Chennai: https://tamilcalendarsheet.com/2027/april/17
+URL:https://tamilcalendarsheet.com/2027/april/17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-04-18@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Chithirai 5 (சித்திரை 5). Trayodasi current at 
+ sunset\, in both halves of the month. Rahu Kalam 16:49–18:22. Timings fo
+ r Chennai: https://tamilcalendarsheet.com/2027/april/18
+URL:https://tamilcalendarsheet.com/2027/april/18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-04-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Chithirai 7 (சித்திரை 7). Full moon: the day th
+ e Pournami tithi covers most of the afternoon. Rahu Kalam 15:15–16:49. T
+ imings for Chennai: https://tamilcalendarsheet.com/2027/april/20
+URL:https://tamilcalendarsheet.com/2027/april/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-04-24@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Chithirai 11 (சித்திரை 11). Krishna Chaturthi c
+ urrent at moonrise. Rahu Kalam 08:59–10:33. Timings for Chennai: https:/
+ /tamilcalendarsheet.com/2027/april/24
+URL:https://tamilcalendarsheet.com/2027/april/24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-05-02@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Chithirai 19 (சித்திரை 19). Ekadasi current at 
+ sunrise (Smarta rule)\, in both halves of the month. Rahu Kalam 16:50–18
+ :24. Timings for Chennai: https://tamilcalendarsheet.com/2027/may/2
+URL:https://tamilcalendarsheet.com/2027/may/2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-05-04@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Chithirai 21 (சித்திரை 21). Trayodasi current a
+ t sunset\, in both halves of the month. Rahu Kalam 15:15–16:50. Timings 
+ for Chennai: https://tamilcalendarsheet.com/2027/may/4
+URL:https://tamilcalendarsheet.com/2027/may/4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-05-06@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Chithirai 23 (சித்திரை 23). New moon: the day t
+ he Amavasai tithi covers most of the afternoon. Rahu Kalam 13:40–15:15. 
+ Timings for Chennai: https://tamilcalendarsheet.com/2027/may/6
+URL:https://tamilcalendarsheet.com/2027/may/6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-05-07@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Chithirai 24 (சித்திரை 24). The day Karthigai n
+ akshatram is current at sunset. Rahu Kalam 10:31–12:06. Timings for Chen
+ nai: https://tamilcalendarsheet.com/2027/may/7
+URL:https://tamilcalendarsheet.com/2027/may/7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-05-11@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Chithirai 28 (சித்திரை 28). Shukla Sashti: the 
+ day Sashti begins in daytime\, else the day it is current at sunrise. Rahu
+  Kalam 15:16–16:51. Timings for Chennai: https://tamilcalendarsheet.com/
+ 2027/may/11
+URL:https://tamilcalendarsheet.com/2027/may/11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-05-16@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Vaikasi 2 (வைகாசி 2). Ekadasi current at sunrise (S
+ marta rule)\, in both halves of the month. Rahu Kalam 16:52–18:27. Timin
+ gs for Chennai: https://tamilcalendarsheet.com/2027/may/16
+URL:https://tamilcalendarsheet.com/2027/may/16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-05-17@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Vaikasi 3 (வைகாசி 3). Trayodasi current at sunset\,
+  in both halves of the month. Rahu Kalam 07:19–08:54. Timings for Chenna
+ i: https://tamilcalendarsheet.com/2027/may/17
+URL:https://tamilcalendarsheet.com/2027/may/17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-05-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Vaikasi 6 (வைகாசி 6). Full moon: the day the Pourna
+ mi tithi covers most of the afternoon. Rahu Kalam 13:41–15:17. Timings f
+ or Chennai: https://tamilcalendarsheet.com/2027/may/20
+URL:https://tamilcalendarsheet.com/2027/may/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-05-23@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Vaikasi 9 (வைகாசி 9). Krishna Chaturthi current at 
+ moonrise. Rahu Kalam 16:53–18:29. Timings for Chennai: https://tamilcale
+ ndarsheet.com/2027/may/23
+URL:https://tamilcalendarsheet.com/2027/may/23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-06-01@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Vaikasi 18 (வைகாசி 18). Ekadasi current at sunrise 
+ (Smarta rule)\, in both halves of the month. Rahu Kalam 15:19–16:56. Tim
+ ings for Chennai: https://tamilcalendarsheet.com/2027/june/1
+URL:https://tamilcalendarsheet.com/2027/june/1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-06-02@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Vaikasi 19 (வைகாசி 19). Trayodasi current at sunset
+ \, in both halves of the month. Rahu Kalam 12:07–13:43. Timings for Chen
+ nai: https://tamilcalendarsheet.com/2027/june/2
+URL:https://tamilcalendarsheet.com/2027/june/2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-06-03@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Vaikasi 20 (வைகாசி 20). The day Karthigai nakshatra
+ m is current at sunset. Rahu Kalam 13:43–15:20. Timings for Chennai: htt
+ ps://tamilcalendarsheet.com/2027/june/3
+URL:https://tamilcalendarsheet.com/2027/june/3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-06-04@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Vaikasi 21 (வைகாசி 21). New moon: the day the Amava
+ sai tithi covers most of the afternoon. Rahu Kalam 10:31–12:07. Timings 
+ for Chennai: https://tamilcalendarsheet.com/2027/june/4
+URL:https://tamilcalendarsheet.com/2027/june/4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-06-09@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Vaikasi 26 (வைகாசி 26). Shukla Sashti: the day Sash
+ ti begins in daytime\, else the day it is current at sunrise. Rahu Kalam 1
+ 2:08–13:45. Timings for Chennai: https://tamilcalendarsheet.com/2027/jun
+ e/9
+URL:https://tamilcalendarsheet.com/2027/june/9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-06-14@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Vaikasi 31 (வைகாசி 31). Ekadasi current at sunrise 
+ (Smarta rule)\, in both halves of the month. Rahu Kalam 07:19–08:56. Tim
+ ings for Chennai: https://tamilcalendarsheet.com/2027/june/14
+URL:https://tamilcalendarsheet.com/2027/june/14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-06-16@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Aani 1 (ஆனி 1). Trayodasi current at sunset\, in both hal
+ ves of the month. Rahu Kalam 12:10–13:46. Timings for Chennai: https://t
+ amilcalendarsheet.com/2027/june/16
+URL:https://tamilcalendarsheet.com/2027/june/16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-06-18@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Aani 3 (ஆனி 3). Full moon: the day the Pournami tithi cov
+ ers most of the afternoon. Rahu Kalam 10:33–12:10. Timings for Chennai: 
+ https://tamilcalendarsheet.com/2027/june/18
+URL:https://tamilcalendarsheet.com/2027/june/18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-06-22@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Aani 7 (ஆனி 7). Krishna Chaturthi current at moonrise. Ra
+ hu Kalam 15:24–17:01. Timings for Chennai: https://tamilcalendarsheet.co
+ m/2027/june/22
+URL:https://tamilcalendarsheet.com/2027/june/22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-06-30@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Aani 15 (ஆனி 15). Ekadasi current at sunrise (Smarta rule
+ )\, in both halves of the month. Rahu Kalam 12:13–13:49. Timings for Che
+ nnai: https://tamilcalendarsheet.com/2027/june/30
+URL:https://tamilcalendarsheet.com/2027/june/30
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-07-01@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Aani 16 (ஆனி 16). Trayodasi current at sunset\, in both h
+ alves of the month. Rahu Kalam 13:49–15:26. Timings for Chennai: https:/
+ /tamilcalendarsheet.com/2027/july/1
+URL:https://tamilcalendarsheet.com/2027/july/1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-07-01@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Aani 16 (ஆனி 16). The day Karthigai nakshatram is current
+  at sunset. Rahu Kalam 13:49–15:26. Timings for Chennai: https://tamilca
+ lendarsheet.com/2027/july/1
+URL:https://tamilcalendarsheet.com/2027/july/1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-07-03@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Aani 18 (ஆனி 18). New moon: the day the Amavasai tithi co
+ vers most of the afternoon. Rahu Kalam 09:00–10:36. Timings for Chennai:
+  https://tamilcalendarsheet.com/2027/july/3
+URL:https://tamilcalendarsheet.com/2027/july/3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-07-08@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Aani 23 (ஆனி 23). Shukla Sashti: the day Sashti begins in
+  daytime\, else the day it is current at sunrise. Rahu Kalam 13:50–15:27
+ . Timings for Chennai: https://tamilcalendarsheet.com/2027/july/8
+URL:https://tamilcalendarsheet.com/2027/july/8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-07-14@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Aani 29 (ஆனி 29). Ekadasi current at sunrise (Smarta rule
+ )\, in both halves of the month. Rahu Kalam 12:15–13:51. Timings for Che
+ nnai: https://tamilcalendarsheet.com/2027/july/14
+URL:https://tamilcalendarsheet.com/2027/july/14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-07-15@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Aani 30 (ஆனி 30). Trayodasi current at sunset\, in both h
+ alves of the month. Rahu Kalam 13:51–15:27. Timings for Chennai: https:/
+ /tamilcalendarsheet.com/2027/july/15
+URL:https://tamilcalendarsheet.com/2027/july/15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-07-18@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Aadi 2 (ஆடி 2). Full moon: the day the Pournami tithi cov
+ ers most of the afternoon. Rahu Kalam 17:03–18:39. Timings for Chennai: 
+ https://tamilcalendarsheet.com/2027/july/18
+URL:https://tamilcalendarsheet.com/2027/july/18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-07-22@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Aadi 6 (ஆடி 6). Krishna Chaturthi current at moonrise. Ra
+ hu Kalam 13:51–15:27. Timings for Chennai: https://tamilcalendarsheet.co
+ m/2027/july/22
+URL:https://tamilcalendarsheet.com/2027/july/22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-07-28@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Aadi 12 (ஆடி 12). The day Karthigai nakshatram is current
+  at sunset. Rahu Kalam 12:15–13:51. Timings for Chennai: https://tamilca
+ lendarsheet.com/2027/july/28
+URL:https://tamilcalendarsheet.com/2027/july/28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-07-29@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Aadi 13 (ஆடி 13). Ekadasi current at sunrise (Smarta rule
+ )\, in both halves of the month. Rahu Kalam 13:51–15:26. Timings for Che
+ nnai: https://tamilcalendarsheet.com/2027/july/29
+URL:https://tamilcalendarsheet.com/2027/july/29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-07-31@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Aadi 15 (ஆடி 15). Trayodasi current at sunset\, in both h
+ alves of the month. Rahu Kalam 09:05–10:40. Timings for Chennai: https:/
+ /tamilcalendarsheet.com/2027/july/31
+URL:https://tamilcalendarsheet.com/2027/july/31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-08-02@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Aadi 17 (ஆடி 17). New moon: the day the Amavasai tithi co
+ vers most of the afternoon. Rahu Kalam 07:30–09:05. Timings for Chennai:
+  https://tamilcalendarsheet.com/2027/august/2
+URL:https://tamilcalendarsheet.com/2027/august/2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-08-07@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Aadi 22 (ஆடி 22). Shukla Sashti: the day Sashti begins in
+  daytime\, else the day it is current at sunrise. Rahu Kalam 09:05–10:40
+ . Timings for Chennai: https://tamilcalendarsheet.com/2027/august/7
+URL:https://tamilcalendarsheet.com/2027/august/7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-08-12@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Aadi 27 (ஆடி 27). Ekadasi current at sunrise (Smarta rule
+ )\, in both halves of the month. Rahu Kalam 13:48–15:23. Timings for Che
+ nnai: https://tamilcalendarsheet.com/2027/august/12
+URL:https://tamilcalendarsheet.com/2027/august/12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-08-14@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Aadi 29 (ஆடி 29). Trayodasi current at sunset\, in both h
+ alves of the month. Rahu Kalam 09:05–10:39. Timings for Chennai: https:/
+ /tamilcalendarsheet.com/2027/august/14
+URL:https://tamilcalendarsheet.com/2027/august/14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-08-16@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Aadi 31 (ஆடி 31). Full moon: the day the Pournami tithi c
+ overs most of the afternoon. Rahu Kalam 07:31–09:05. Timings for Chennai
+ : https://tamilcalendarsheet.com/2027/august/16
+URL:https://tamilcalendarsheet.com/2027/august/16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-08-20@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Aavani 4 (ஆவணி 4). Krishna Chaturthi current at moonris
+ e. Rahu Kalam 10:39–12:12. Timings for Chennai: https://tamilcalendarshe
+ et.com/2027/august/20
+URL:https://tamilcalendarsheet.com/2027/august/20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-08-24@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Aavani 8 (ஆவணி 8). The day Karthigai nakshatram is curr
+ ent at sunset. Rahu Kalam 15:18–16:52. Timings for Chennai: https://tami
+ lcalendarsheet.com/2027/august/24
+URL:https://tamilcalendarsheet.com/2027/august/24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-08-28@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Aavani 12 (ஆவணி 12). Ekadasi current at sunrise (Smarta
+  rule)\, in both halves of the month. Rahu Kalam 09:04–10:37. Timings fo
+ r Chennai: https://tamilcalendarsheet.com/2027/august/28
+URL:https://tamilcalendarsheet.com/2027/august/28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-08-29@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Aavani 13 (ஆவணி 13). Trayodasi current at sunset\, in b
+ oth halves of the month. Rahu Kalam 16:49–18:22. Timings for Chennai: ht
+ tps://tamilcalendarsheet.com/2027/august/29
+URL:https://tamilcalendarsheet.com/2027/august/29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-08-31@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Aavani 15 (ஆவணி 15). New moon: the day the Amavasai tit
+ hi covers most of the afternoon. Rahu Kalam 15:15–16:48. Timings for Che
+ nnai: https://tamilcalendarsheet.com/2027/august/31
+URL:https://tamilcalendarsheet.com/2027/august/31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-09-05@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Aavani 20 (ஆவணி 20). Shukla Sashti: the day Sashti begi
+ ns in daytime\, else the day it is current at sunrise. Rahu Kalam 16:45–
+ 18:17. Timings for Chennai: https://tamilcalendarsheet.com/2027/september/
+ 5
+URL:https://tamilcalendarsheet.com/2027/september/5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-09-11@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Aavani 26 (ஆவணி 26). Ekadasi current at sunrise (Smarta
+  rule)\, in both halves of the month. Rahu Kalam 09:02–10:34. Timings fo
+ r Chennai: https://tamilcalendarsheet.com/2027/september/11
+URL:https://tamilcalendarsheet.com/2027/september/11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-09-13@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Aavani 28 (ஆவணி 28). Trayodasi current at sunset\, in b
+ oth halves of the month. Rahu Kalam 07:30–09:01. Timings for Chennai: ht
+ tps://tamilcalendarsheet.com/2027/september/13
+URL:https://tamilcalendarsheet.com/2027/september/13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-09-15@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Aavani 30 (ஆவணி 30). Full moon: the day the Pournami ti
+ thi covers most of the afternoon. Rahu Kalam 12:04–13:36. Timings for Ch
+ ennai: https://tamilcalendarsheet.com/2027/september/15
+URL:https://tamilcalendarsheet.com/2027/september/15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-09-19@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Purattasi 3 (புரட்டாசி 3). Krishna Chaturthi 
+ current at moonrise. Rahu Kalam 16:36–18:08. Timings for Chennai: https:
+ //tamilcalendarsheet.com/2027/september/19
+URL:https://tamilcalendarsheet.com/2027/september/19
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-09-21@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Purattasi 5 (புரட்டாசி 5). The day Karthigai 
+ nakshatram is current at sunset. Rahu Kalam 15:04–16:35. Timings for Che
+ nnai: https://tamilcalendarsheet.com/2027/september/21
+URL:https://tamilcalendarsheet.com/2027/september/21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-09-26@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Purattasi 10 (புரட்டாசி 10). Ekadasi current 
+ at sunrise (Smarta rule)\, in both halves of the month. Rahu Kalam 16:32
+ –18:03. Timings for Chennai: https://tamilcalendarsheet.com/2027/septemb
+ er/26
+URL:https://tamilcalendarsheet.com/2027/september/26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-09-27@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Purattasi 11 (புரட்டாசி 11). Trayodasi curren
+ t at sunset\, in both halves of the month. Rahu Kalam 07:29–08:59. Timin
+ gs for Chennai: https://tamilcalendarsheet.com/2027/september/27
+URL:https://tamilcalendarsheet.com/2027/september/27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-09-29@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Purattasi 13 (புரட்டாசி 13). New moon: the da
+ y the Amavasai tithi covers most of the afternoon. Rahu Kalam 11:59–13:3
+ 0. Timings for Chennai: https://tamilcalendarsheet.com/2027/september/29
+URL:https://tamilcalendarsheet.com/2027/september/29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-10-05@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Purattasi 19 (புரட்டாசி 19). Shukla Sashti: t
+ he day Sashti begins in daytime\, else the day it is current at sunrise. R
+ ahu Kalam 14:57–16:27. Timings for Chennai: https://tamilcalendarsheet.c
+ om/2027/october/5
+URL:https://tamilcalendarsheet.com/2027/october/5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-10-11@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Purattasi 25 (புரட்டாசி 25). Ekadasi current 
+ at sunrise (Smarta rule)\, in both halves of the month. Rahu Kalam 07:28
+ –08:57. Timings for Chennai: https://tamilcalendarsheet.com/2027/october
+ /11
+URL:https://tamilcalendarsheet.com/2027/october/11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-10-12@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Purattasi 26 (புரட்டாசி 26). Trayodasi curren
+ t at sunset\, in both halves of the month. Rahu Kalam 14:54–16:23. Timin
+ gs for Chennai: https://tamilcalendarsheet.com/2027/october/12
+URL:https://tamilcalendarsheet.com/2027/october/12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-10-15@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Purattasi 29 (புரட்டாசி 29). Full moon: the d
+ ay the Pournami tithi covers most of the afternoon. Rahu Kalam 10:26–11:
+ 55. Timings for Chennai: https://tamilcalendarsheet.com/2027/october/15
+URL:https://tamilcalendarsheet.com/2027/october/15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-10-18@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Aippasi 1 (ஐப்பசி 1). The day Karthigai nakshatram 
+ is current at sunset. Rahu Kalam 07:28–08:57. Timings for Chennai: https
+ ://tamilcalendarsheet.com/2027/october/18
+URL:https://tamilcalendarsheet.com/2027/october/18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-10-18@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Aippasi 1 (ஐப்பசி 1). Krishna Chaturthi current at 
+ moonrise. Rahu Kalam 07:28–08:57. Timings for Chennai: https://tamilcale
+ ndarsheet.com/2027/october/18
+URL:https://tamilcalendarsheet.com/2027/october/18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-10-25@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Aippasi 8 (ஐப்பசி 8). Ekadasi current at sunrise (S
+ marta rule)\, in both halves of the month. Rahu Kalam 07:29–08:57. Timin
+ gs for Chennai: https://tamilcalendarsheet.com/2027/october/25
+URL:https://tamilcalendarsheet.com/2027/october/25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-10-27@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Aippasi 10 (ஐப்பசி 10). Trayodasi current at sunset
+ \, in both halves of the month. Rahu Kalam 11:53–13:21. Timings for Chen
+ nai: https://tamilcalendarsheet.com/2027/october/27
+URL:https://tamilcalendarsheet.com/2027/october/27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-10-29@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Aippasi 12 (ஐப்பசி 12). New moon: the day the Amava
+ sai tithi covers most of the afternoon. Rahu Kalam 10:25–11:53. Timings 
+ for Chennai: https://tamilcalendarsheet.com/2027/october/29
+URL:https://tamilcalendarsheet.com/2027/october/29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-11-04@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Aippasi 18 (ஐப்பசி 18). Shukla Sashti: the day Sash
+ ti begins in daytime\, else the day it is current at sunrise. Rahu Kalam 1
+ 3:20–14:47. Timings for Chennai: https://tamilcalendarsheet.com/2027/nov
+ ember/4
+URL:https://tamilcalendarsheet.com/2027/november/4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-11-10@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Aippasi 24 (ஐப்பசி 24). Ekadasi current at sunrise 
+ (Smarta rule)\, in both halves of the month. Rahu Kalam 11:53–13:20. Tim
+ ings for Chennai: https://tamilcalendarsheet.com/2027/november/10
+URL:https://tamilcalendarsheet.com/2027/november/10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-11-11@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Aippasi 25 (ஐப்பசி 25). Trayodasi current at sunset
+ \, in both halves of the month. Rahu Kalam 13:20–14:46. Timings for Chen
+ nai: https://tamilcalendarsheet.com/2027/november/11
+URL:https://tamilcalendarsheet.com/2027/november/11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-11-13@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Aippasi 27 (ஐப்பசி 27). Full moon: the day the Pour
+ nami tithi covers most of the afternoon. Rahu Kalam 09:00–10:26. Timings
+  for Chennai: https://tamilcalendarsheet.com/2027/november/13
+URL:https://tamilcalendarsheet.com/2027/november/13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-11-14@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Aippasi 28 (ஐப்பசி 28). The day Karthigai nakshatra
+ m is current at sunset. Rahu Kalam 16:13–17:39. Timings for Chennai: htt
+ ps://tamilcalendarsheet.com/2027/november/14
+URL:https://tamilcalendarsheet.com/2027/november/14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-11-17@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Karthigai 1 (கார்த்திகை 1). Krishna Chaturt
+ hi current at moonrise. Rahu Kalam 11:54–13:20. Timings for Chennai: htt
+ ps://tamilcalendarsheet.com/2027/november/17
+URL:https://tamilcalendarsheet.com/2027/november/17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-11-24@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Karthigai 8 (கார்த்திகை 8). Ekadasi current
+  at sunrise (Smarta rule)\, in both halves of the month. Rahu Kalam 11:55
+ –13:21. Timings for Chennai: https://tamilcalendarsheet.com/2027/novembe
+ r/24
+URL:https://tamilcalendarsheet.com/2027/november/24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-11-25@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Karthigai 9 (கார்த்திகை 9). Trayodasi curre
+ nt at sunset\, in both halves of the month. Rahu Kalam 13:22–14:47. Timi
+ ngs for Chennai: https://tamilcalendarsheet.com/2027/november/25
+URL:https://tamilcalendarsheet.com/2027/november/25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-11-27@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Karthigai 11 (கார்த்திகை 11). New moon: the
+  day the Amavasai tithi covers most of the afternoon. Rahu Kalam 09:05–1
+ 0:31. Timings for Chennai: https://tamilcalendarsheet.com/2027/november/27
+URL:https://tamilcalendarsheet.com/2027/november/27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sashti-2027-12-03@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Sashti Viratham · சஷ்டி விரதம்
+DESCRIPTION:Karthigai 17 (கார்த்திகை 17). Shukla Sashti
+ : the day Sashti begins in daytime\, else the day it is current at sunrise
+ . Rahu Kalam 10:33–11:58. Timings for Chennai: https://tamilcalendarshee
+ t.com/2027/december/3
+URL:https://tamilcalendarsheet.com/2027/december/3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-12-09@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Karthigai 23 (கார்த்திகை 23). Ekadasi curre
+ nt at sunrise (Smarta rule)\, in both halves of the month. Rahu Kalam 13:2
+ 6–14:52. Timings for Chennai: https://tamilcalendarsheet.com/2027/decemb
+ er/9
+URL:https://tamilcalendarsheet.com/2027/december/9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-12-11@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Karthigai 25 (கார்த்திகை 25). Trayodasi cur
+ rent at sunset\, in both halves of the month. Rahu Kalam 09:11–10:37. Ti
+ mings for Chennai: https://tamilcalendarsheet.com/2027/december/11
+URL:https://tamilcalendarsheet.com/2027/december/11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-2027-12-11@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Karthigai Viratham · கார்த்திகை விரத
+ ம்
+DESCRIPTION:Karthigai 25 (கார்த்திகை 25). The day Karth
+ igai nakshatram is current at sunset. Rahu Kalam 09:11–10:37. Timings fo
+ r Chennai: https://tamilcalendarsheet.com/2027/december/11
+URL:https://tamilcalendarsheet.com/2027/december/11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pournami-2027-12-13@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Pournami · பௌர்ணமி
+DESCRIPTION:Karthigai 27 (கார்த்திகை 27). Full moon: th
+ e day the Pournami tithi covers most of the afternoon. Rahu Kalam 07:47–
+ 09:12. Timings for Chennai: https://tamilcalendarsheet.com/2027/december/1
+ 3
+URL:https://tamilcalendarsheet.com/2027/december/13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sankatahara-2027-12-16@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Sankatahara Chathurthi · சங்கடஹர சதுர்
+ த்தி
+DESCRIPTION:Margazhi 1 (மார்கழி 1). Krishna Chaturthi current
+  at moonrise. Rahu Kalam 13:29–14:55. Timings for Chennai: https://tamil
+ calendarsheet.com/2027/december/16
+URL:https://tamilcalendarsheet.com/2027/december/16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ekadasi-2027-12-23@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Ekadasi · ஏகாதசி
+DESCRIPTION:Margazhi 8 (மார்கழி 8). Ekadasi current at sunris
+ e (Smarta rule)\, in both halves of the month. Rahu Kalam 13:33–14:58. T
+ imings for Chennai: https://tamilcalendarsheet.com/2027/december/23
+URL:https://tamilcalendarsheet.com/2027/december/23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pradosham-2027-12-25@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Pradosham · பிரதோஷம்
+DESCRIPTION:Margazhi 10 (மார்கழி 10). Trayodasi current at su
+ nset\, in both halves of the month. Rahu Kalam 09:18–10:44. Timings for 
+ Chennai: https://tamilcalendarsheet.com/2027/december/25
+URL:https://tamilcalendarsheet.com/2027/december/25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amavasai-2027-12-27@tamilcalendarsheet.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Amavasai · அமாவாசை
+DESCRIPTION:Margazhi 12 (மார்கழி 12). New moon: the day the A
+ mavasai tithi covers most of the afternoon. Rahu Kalam 07:54–09:19. Timi
+ ngs for Chennai: https://tamilcalendarsheet.com/2027/december/27
+URL:https://tamilcalendarsheet.com/2027/december/27
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
